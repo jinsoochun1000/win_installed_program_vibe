@@ -1,0 +1,58 @@
+## 빌드 결과물 (컴파일 산출물)
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## Visual Studio 캐시 및 임시 파일
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+*.dbmdl
+
+## Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/
+
+## Rider (JetBrains)
+.idea/
+*.sln.iml
+
+## NuGet 패키지 캐시 및 복원 산출물
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+project.lock.json
+project.assets.json
+
+## 단위 테스트 및 코드 커버리지
+TestResults/
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.visualstudio.coverage
+*.coverage
+*.coveragexml
+
+## 게시(Publish) 산출물
+publish/
+*.publishproj
+*.pubxml
+
+## 환경 변수 및 보안 키
+.env
+.env.*
+appsettings.Development.json
+appsettings.Local.json
+
+## OS 생성 파일
+.DS_Store
+Thumbs.db
+ehthumbs.db
