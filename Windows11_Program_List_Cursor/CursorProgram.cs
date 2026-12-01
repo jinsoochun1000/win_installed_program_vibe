@@ -1,4 +1,4 @@
-using Windows11.ProgramList.Core;
+using Windows11.ProgramList.Console;
 
 if (!OperatingSystem.IsWindows())
 {

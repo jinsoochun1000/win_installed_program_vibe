@@ -9,8 +9,4 @@
     <AssemblyName>Windows11.ProgramList.Console</AssemblyName>
   </PropertyGroup>
 
-  <ItemGroup>
-    <ProjectReference Include="..\Windows11.ProgramList.Core\Windows11.ProgramList.Core.csproj" />
-  </ItemGroup>
-
 </Project>
